@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lista de Climas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="header">
+    <h1>🌤️ Lista de Climas</h1>
+    <p>Adicione cidades, veja o clima atual e acompanhe a previsão do tempo</p>
+  </div>
+
+  <div class="card">
+    <div class="section-label">Nova cidade</div>
+    <div class="input-row">
+      <input type="text" id="inputCidade" placeholder="Ex: São Paulo, London, Tokyo..." />
+      <button class="btn-add">Adicionar cidade</button>
+    </div>
+    <div class="erro-msg" id="erroMsg"></div>
+  </div>
+
+  <div class="card">
+    <div class="section-label">Buscar cidades</div>
+    <input type="text" class="search-input" id="inputBusca" placeholder="Digite para buscar..."/>
+    <label class="checkbox-row">
+  </div>
+
+  <div class="stats-bar">
+    <div id="totalCidades"> <p>Total de cidades:</p> <p class="CidadesContador">0</p></div>
+    <button class="btn-clear" >🗑️ Limpar tudo</button>
+  </div>
+
+  <div class="lista">
+    <ul id="lista">
+    </ul>
+</div>
+</body>
+  <script src="script.js"></script>
+</html>

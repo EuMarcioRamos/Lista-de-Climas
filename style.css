@@ -1,0 +1,318 @@
+:root {
+    --bg: #0f1b2d;
+    --card-bg: #162236;
+    --card2-bg: #1c2d45;
+    --accent: #38bdf8;
+    --accent2: #0ea5e9;
+    --accent3: #7dd3fc;
+    --text: #e2f0fb;
+    --muted: #7ea8c471;
+    --danger: #f87171;
+    --success: #34d399;
+    --border: #1e3a5f;
+    --radius: 16px;
+    --shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--bg);
+    min-height: 100vh;
+    color: var(--text);
+    padding: 32px 16px 60px;
+    background-image:
+        radial-gradient(ellipse at 10% 20%, rgba(56, 189, 248, 0.07) 0%, transparent 50%),
+        radial-gradient(ellipse at 90% 80%, rgba(14, 165, 233, 0.06) 0%, transparent 50%);
+}
+
+/* HEADER */
+.header {
+    max-width: 680px;
+    margin: 0 auto 32px;
+    background: linear-gradient(135deg, #0ea5e9 0%, #0369a1 100%);
+    border-radius: var(--radius);
+    padding: 32px 36px;
+    box-shadow: var(--shadow), 0 0 60px rgba(14, 165, 233, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.header::before {
+    content: '🌍';
+    position: absolute;
+    right: 28px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 64px;
+    opacity: 0.18;
+}
+
+.header h1 {
+    font-family: 'Rubik', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 0.97rem;
+    font-weight: 400;
+}
+
+/* CARD */
+.card {
+    max-width: 680px;
+    margin: 0 auto 24px;
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 28px 28px 24px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+}
+
+.section-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--muted);
+    margin-bottom: 10px;
+}
+
+/* INPUT ROW */
+.input-row {
+    display: flex;
+    gap: 10px;
+}
+
+.input-row input {
+    flex: 1;
+    background: var(--card2-bg);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+    font-family: 'Nunito', sans-serif;
+    font-size: 1rem;
+    padding: 12px 16px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-row input:focus {
+    border-color: var(--accent);
+}
+
+.input-row input::placeholder {
+    color: var(--muted);
+}
+
+.btn-add {
+    background: linear-gradient(135deg, var(--accent2), #0284c7);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: transform 0.15s, box-shadow 0.15s;
+    box-shadow: 0 4px 14px rgba(14, 165, 233, 0.35);
+}
+
+.btn-add:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(14, 165, 233, 0.45);
+}
+
+.btn-add:active {
+    transform: translateY(0);
+}
+
+/* BUSCA / FILTROS */
+.search-input {
+    width: 100%;
+    background: var(--card2-bg);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+    font-family: 'Nunito', sans-serif;
+    font-size: 1rem;
+    padding: 12px 16px;
+    outline: none;
+    transition: border-color 0.2s;
+    margin-bottom: 14px;
+}
+
+.search-input:focus {
+    border-color: var(--accent);
+}
+
+.search-input::placeholder {
+    color: var(--muted);
+}
+
+
+
+/* STATS BAR */
+.stats-bar {
+    max-width: 680px;
+    margin: 0 auto 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.88rem;
+    color: var(--muted);
+    font-weight: 600;
+}
+
+#totalCidades{
+    display: flex;
+    gap: 10px;
+}
+
+.btn-clear {
+    background: transparent;
+    border: 1.5px solid #7f1d1d;
+    color: var(--danger);
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-clear:hover {
+    background: rgba(248, 113, 113, 0.1);
+}
+
+/* LISTA */
+.lista {
+    max-width: 680px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* ITEM */
+.item {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    margin-bottom: 20px;
+    gap: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    transition: transform 0.15s, box-shadow 0.15s;
+    animation: fadeIn 0.3s ease;
+    list-style: none;
+}
+
+.item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.item-info {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+    min-width: 0;
+    gap: 60px;
+}
+
+.item-nome {
+    font-family: 'Rubik', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+}
+
+.item-clima {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.clima-temp-atual, .clima-temp-max, .clima-temp-min, .clima-temp-icon {
+    display: flex;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1;
+}
+
+.graus-atual, .graus-max, .graus-min {
+    font-family: 'Rubik', sans-serif;
+    text-align: center;
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+
+.btn-remove {
+    background: transparent;
+    border: none;
+    color: #4a6080;
+    font-size: 1.1rem;
+    cursor: pointer;
+    padding: 4px 6px;
+    border-radius: 6px;
+    transition: color 0.2s, background 0.2s;
+    flex-shrink: 0;
+    margin-top: -2px;
+}
+
+.btn-remove:hover {
+    color: var(--danger);
+    background: rgba(248, 113, 113, 0.1);
+}
+
+@keyframes pulse {
+    from {
+        opacity: 0.5;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* ERRO */
+.erro-msg {
+    font-size: 0.85rem;
+    color: var(--danger);
+    margin-top: 8px;
+    font-weight: 600;
+}
